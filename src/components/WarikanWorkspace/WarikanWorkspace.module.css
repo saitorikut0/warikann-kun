@@ -1,0 +1,476 @@
+.completedBanner {
+  background: #e6f2ff;
+  color: #004085;
+  padding: 16px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 12px;
+  border: 2px solid #b8daff;
+  font-size: 15px;
+}
+
+.btnComplete {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #ffca28, #ffb300);
+  color: #333;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(255, 193, 7, 0.3);
+  margin-bottom: 20px;
+}
+
+.btnReopen {
+  width: 100%;
+  padding: 12px;
+  background: white;
+  color: #6c757d;
+  border: 2px solid #dee2e6;
+  border-radius: 25px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.btnPrimary,
+.btnSubmitMain {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #3498db, #0056b3);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0, 86, 179, 0.25);
+  margin-bottom: 20px;
+}
+
+.btnSave {
+  margin-bottom: 0;
+}
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 20, 50, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  overflow-y: auto;
+  padding-top: 20px;
+  box-sizing: border-box;
+  z-index: 100;
+}
+
+.modalContent {
+  background: white;
+  padding: 20px;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 420px;
+  margin-bottom: 40px;
+  box-sizing: border-box;
+  border: 4px solid #e6f2ff;
+}
+
+.modalMini {
+  max-width: 320px;
+  align-self: center;
+  margin-top: -10vh;
+}
+
+.modalHeader {
+  margin-bottom: 12px;
+}
+
+.modalLogoTitle {
+  font-size: 20px;
+}
+
+.modalPelicanImg {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+
+.tabContainer {
+  display: flex;
+  border-bottom: 2px solid #e9ecef;
+  margin-bottom: 20px;
+}
+
+.tab {
+  flex: 1;
+  text-align: center;
+  padding: 10px 0;
+  font-size: 14px;
+  color: #6c757d;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.tabActive {
+  color: #007bff;
+  border-bottom: 3px solid #007bff;
+}
+
+.tabBadge {
+  background: #ffc107;
+  color: #212529;
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 10px;
+  margin-right: 4px;
+}
+
+.sentenceBlock {
+  font-size: 15px;
+  line-height: 2.3;
+  color: #333;
+}
+
+.inlineSelect,
+.inlineInput {
+  padding: 6px 10px;
+  border: 1px solid #93c5fd;
+  border-radius: 8px;
+  font-size: 15px;
+  background-color: white;
+  margin: 0 4px;
+}
+
+.inlineInput {
+  width: 110px;
+}
+
+.checkboxGroup {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 12px 0;
+  padding: 8px;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.checkboxItem {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+}
+
+.checkboxItem input {
+  accent-color: #007bff;
+  width: 18px;
+  height: 18px;
+}
+
+.fieldGroup {
+  margin-bottom: 14px;
+}
+
+.fieldLabel {
+  font-size: 13px;
+  font-weight: bold;
+  color: #6c757d;
+  margin-bottom: 6px;
+}
+
+.memberCostRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.memberName {
+  font-size: 14px;
+}
+
+.memberCostInput {
+  width: 110px;
+  text-align: right;
+  padding: 8px;
+  border: 1px solid #ced4da;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.totalRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 16px;
+  border-top: 1px solid #e9ecef;
+  padding-top: 12px;
+}
+
+.totalLabel {
+  font-size: 15px;
+  margin: 0;
+}
+
+.totalValue {
+  font-weight: bold;
+  font-size: 18px;
+  color: #007bff;
+}
+
+.actionBtnsRow {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.actionBtnsColumn {
+  flex-direction: column;
+  margin-top: 24px;
+}
+
+.btnBackGray {
+  width: 100%;
+  padding: 12px;
+  background: white;
+  color: #6c757d;
+  border: 2px solid #e2e8f0;
+  border-radius: 25px;
+  font-size: 15px;
+  cursor: pointer;
+  text-align: center;
+  font-weight: bold;
+}
+
+.btnSubmitRed {
+  width: 100%;
+  padding: 12px;
+  background: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 15px;
+  cursor: pointer;
+  text-align: center;
+  font-weight: bold;
+}
+
+.miniBtn {
+  margin: 0;
+  padding: 10px;
+}
+
+.sectionTitle {
+  font-size: 16px;
+  font-weight: bold;
+  margin: 20px 0 10px 0;
+  color: #0056b3;
+}
+
+.emptyText {
+  color: #888;
+  font-size: 13px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 12px 16px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.03);
+  border-left: 4px solid #007bff;
+}
+
+.cardTitleRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.cardTitle {
+  font-weight: bold;
+  font-size: 15px;
+  margin-bottom: 2px;
+}
+
+.cardActions {
+  display: flex;
+  gap: 2px;
+  margin-left: 4px;
+}
+
+.btnEditItem {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  color: #6c757d;
+  padding: 2px;
+}
+
+.btnDeleteItem {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  color: #dc3545;
+  padding: 2px;
+}
+
+.cardSub {
+  font-size: 12px;
+  color: #6c757d;
+  margin-bottom: 6px;
+}
+
+.cardAmount {
+  font-weight: bold;
+  font-size: 16px;
+  color: #007bff;
+  text-align: right;
+}
+
+.badgeGroup {
+  display: flex;
+  gap: 4px;
+}
+
+.badge {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 1px solid #ffc107;
+  color: #a16207;
+  font-size: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff9e6;
+  font-weight: bold;
+}
+
+.settleCard {
+  background: white;
+  border-left: 5px solid #ffc107;
+  padding: 14px 12px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  font-size: 15px;
+  color: #333;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  transition: all 0.2s;
+}
+
+.settleLabel {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  width: 100%;
+  margin: 0;
+}
+
+.settleCheckbox {
+  width: 22px;
+  height: 22px;
+  accent-color: #007bff;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.settleCompleted {
+  background: #f8f9fa;
+  border-left: 5px solid #ced4da;
+  color: #adb5bd;
+}
+
+.settleCompleted .settleText {
+  text-decoration: line-through;
+  color: #adb5bd;
+}
+
+.eventManagementArea {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px dashed #ced4da;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.eventManagementTitle {
+  font-size: 13px;
+  font-weight: bold;
+  color: #6c757d;
+  text-align: center;
+}
+
+.btnManageRename {
+  padding: 12px;
+  background: white;
+  border: 2px solid #007bff;
+  color: #007bff;
+  border-radius: 12px;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.btnManageDelete {
+  padding: 12px;
+  background: #fff0f0;
+  border: 2px solid #dc3545;
+  color: #dc3545;
+  border-radius: 12px;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.miniModalTitleBlue {
+  margin-top: 0;
+  color: #0056b3;
+  font-size: 18px;
+}
+
+.miniModalTitleRed {
+  margin-top: 0;
+  color: #dc3545;
+  font-size: 18px;
+}
+
+.miniModalDesc {
+  font-size: 13px;
+  color: #6c757d;
+  margin-bottom: 12px;
+}
+
+.miniModalInput {
+  margin-bottom: 16px;
+}
+
+.deleteConfirmText {
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.deleteWarningText {
+  font-size: 12px;
+  color: #dc3545;
+  margin-bottom: 16px;
+}

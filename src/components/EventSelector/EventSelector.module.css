@@ -1,0 +1,61 @@
+.eventSelectWrapper {
+  margin-bottom: 14px;
+}
+
+.headerSelect {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 2px solid #007bff;
+  font-size: 15px;
+  background-color: white;
+  color: #333;
+  font-weight: bold;
+  box-sizing: border-box;
+}
+
+.uncompletedWrapper {
+  margin-bottom: 20px;
+}
+
+.uncompletedTitle {
+  font-size: 13px;
+  font-weight: bold;
+  color: #6c757d;
+  margin-bottom: 8px;
+}
+
+.uncompletedList {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+}
+
+.uncompletedCard {
+  flex: 0 0 calc(33.33% - 6px);
+  background: white;
+  border: 2px solid #007bff;
+  border-radius: 12px;
+  padding: 12px 8px;
+  text-align: center;
+  font-size: 13px;
+  font-weight: bold;
+  color: #0056b3;
+  cursor: pointer;
+  scroll-snap-align: start;
+  box-shadow: 0 2px 4px rgba(0, 123, 255, 0.1);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.uncompletedCard:active {
+  transform: scale(0.95);
+}
+
+.newEventBox {
+  margin-bottom: 12px;
+}

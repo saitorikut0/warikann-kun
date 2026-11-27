@@ -1,0 +1,25 @@
+---
+import Layout from "../layouts/Layout.astro";
+import EventSelector from "../components/EventSelector/EventSelector";
+import WarikanWorkspace from "../components/WarikanWorkspace/WarikanWorkspace";
+import { PELICAN_IMG_URL } from "../lib/warikan";
+---
+
+<Layout title="ワリカンくん - 割り勘精算アプリ">
+  <main class="wk-container">
+    <header class="app-header">
+      <div class="logo-title">
+        <img
+          src={PELICAN_IMG_URL}
+          alt="ペリカン"
+          style="width: 45px; height: 45px; object-fit: contain;"
+        />
+        ワリカンくん
+      </div>
+      <div class="logo-sub">PELICAN WALIKAN</div>
+    </header>
+
+    <EventSelector client:load />
+    <WarikanWorkspace client:load />
+  </main>
+</Layout>
